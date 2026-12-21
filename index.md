@@ -1,4 +1,4 @@
-# Euglena Bioreactor Analysis
+# Pioreactor Final Report
 
 A collection of Google Colab notebooks for data analysis and growth modeling of *Euglena gracilis* in bioreactors.
 
